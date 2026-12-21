@@ -1,0 +1,2311 @@
+{
+  "bookId": "vita-nostra",
+  "bookTitle": "Vita Nostra",
+  "bookAuthor": "Марина и Сергей Дяченко",
+  "totalDurationSec": 3685.38,
+  "defaultQuestionDurationSec": 12,
+  "chapters": [
+    {
+      "id": "ch00",
+      "number": 0,
+      "title": "Раздел 0. Об авторе и книге",
+      "shortTitle": "Об авторе и книге",
+      "duration": 240.98,
+      "audio": "media/chapters/ch00.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch00_001.webp",
+          "title": "Книга «Вита Ностра» на полке"
+        },
+        {
+          "time": 7.88,
+          "src": "media/slides/ch00_002.webp",
+          "title": "Рабочий стол киевских писателей"
+        },
+        {
+          "time": 18.32,
+          "src": "media/slides/ch00_003.webp",
+          "title": "Свет сквозь стену жанров"
+        },
+        {
+          "time": 27.23,
+          "src": "media/slides/ch00_004.webp",
+          "title": "Признание и переводы романа"
+        },
+        {
+          "time": 35.3,
+          "src": "media/slides/ch00_005.webp",
+          "title": "Мировой читательский отклик"
+        },
+        {
+          "time": 43.52,
+          "src": "media/slides/ch00_006.webp",
+          "title": "Анти-сказка о школе"
+        },
+        {
+          "time": 51.94,
+          "src": "media/slides/ch00_007.webp",
+          "title": "Поиск истока замысла"
+        },
+        {
+          "time": 60.0,
+          "src": "media/slides/ch00_008.webp",
+          "title": "Спектакль по пьесе «Урок»"
+        },
+        {
+          "time": 66.38,
+          "src": "media/slides/ch00_009.webp",
+          "title": "Словесная муштра на сцене"
+        },
+        {
+          "time": 74.12,
+          "src": "media/slides/ch00_010.webp",
+          "title": "Переворот сюжета"
+        },
+        {
+          "time": 81.8,
+          "src": "media/slides/ch00_011.webp",
+          "title": "Рождение нового мира из слова"
+        },
+        {
+          "time": 88.5,
+          "src": "media/slides/ch00_012.webp",
+          "title": "Метод эм-реализма"
+        },
+        {
+          "time": 99.02,
+          "src": "media/slides/ch00_013.webp",
+          "title": "Обманчиво простой приём"
+        },
+        {
+          "time": 105.56,
+          "src": "media/slides/ch00_014.webp",
+          "title": "Приморский посёлок и поезд"
+        },
+        {
+          "time": 111.3,
+          "src": "media/slides/ch00_015.webp",
+          "title": "Общага с полосатыми матрацами"
+        },
+        {
+          "time": 116.58,
+          "src": "media/slides/ch00_016.webp",
+          "title": "Дымная кухня и бессонная усталость"
+        },
+        {
+          "time": 127.44,
+          "src": "media/slides/ch00_017.webp",
+          "title": "Сашка Самохина на пороге перемен"
+        },
+        {
+          "time": 136.56,
+          "src": "media/slides/ch00_018.webp",
+          "title": "Честная и жёсткая интонация"
+        },
+        {
+          "time": 141.6,
+          "src": "media/slides/ch00_019.webp",
+          "title": "Авторское обещание света"
+        },
+        {
+          "time": 154.84,
+          "src": "media/slides/ch00_020.webp",
+          "title": "Тяжесть испытания"
+        },
+        {
+          "time": 161.2,
+          "src": "media/slides/ch00_021.webp",
+          "title": "Мгновение эвкатастрофы"
+        },
+        {
+          "time": 169.3,
+          "src": "media/slides/ch00_022.webp",
+          "title": "Последнее усилие добра"
+        },
+        {
+          "time": 176.14,
+          "src": "media/slides/ch00_023.webp",
+          "title": "Загадка латинского заглавия"
+        },
+        {
+          "time": 185.08,
+          "src": "media/slides/ch00_024.webp",
+          "title": "Перевод: «наша жизнь»"
+        },
+        {
+          "time": 190.86,
+          "src": "media/slides/ch00_025.webp",
+          "title": "Студенческий гимн Гаудеамус"
+        },
+        {
+          "time": 197.7,
+          "src": "media/slides/ch00_026.webp",
+          "title": "Краткость человеческой жизни"
+        },
+        {
+          "time": 204.42,
+          "src": "media/slides/ch00_027.webp",
+          "title": "Сашкина неприязнь к гимну"
+        },
+        {
+          "time": 207.26,
+          "src": "media/slides/ch00_028.webp",
+          "title": "Вопрос ведущей: порог истории"
+        },
+        {
+          "time": 220.04,
+          "src": "media/slides/ch00_029.webp",
+          "title": "Вопрос ведущей: почему «Наша жизнь»?"
+        },
+        {
+          "time": 230.92,
+          "src": "media/slides/ch00_030.webp",
+          "title": "Переход в жаркий июль у моря"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c01_ch00_0",
+          "shortsCode": "Круг 1",
+          "time": 207.46,
+          "question": "Почему роман о «тёмном магическом институте» называется «Наша жизнь» (Vita Nostra)?",
+          "anchor": "Давайте остановимся на самом пороге истории. Перед нами роман о",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Раздел 1. Курорт, буёк и золотые монеты",
+      "shortTitle": "Курорт, буёк и золотые монеты",
+      "duration": 286.26,
+      "audio": "media/chapters/ch01.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch01_001.webp",
+          "title": "Курортная пятиэтажка у моря"
+        },
+        {
+          "time": 8.74,
+          "src": "media/slides/ch01_002.webp",
+          "title": "Общая съёмная квартира"
+        },
+        {
+          "time": 14.7,
+          "src": "media/slides/ch01_003.webp",
+          "title": "Переодевание в тесной ванной"
+        },
+        {
+          "time": 22.8,
+          "src": "media/slides/ch01_004.webp",
+          "title": "Разговор с мамой про пирожки"
+        },
+        {
+          "time": 30.34,
+          "src": "media/slides/ch01_005.webp",
+          "title": "Улица, Ведущая к Морю"
+        },
+        {
+          "time": 38.0,
+          "src": "media/slides/ch01_006.webp",
+          "title": "«Павлиновые» деревья"
+        },
+        {
+          "time": 50.44,
+          "src": "media/slides/ch01_007.webp",
+          "title": "Ярко-красный буёк на горизонте"
+        },
+        {
+          "time": 60.68,
+          "src": "media/slides/ch01_008.webp",
+          "title": "Последний день беззаботности"
+        },
+        {
+          "time": 67.8,
+          "src": "media/slides/ch01_009.webp",
+          "title": "Обрыв детства у киоска"
+        },
+        {
+          "time": 72.22,
+          "src": "media/slides/ch01_010.webp",
+          "title": "Человек в непрозрачных чёрных очках"
+        },
+        {
+          "time": 79.88,
+          "src": "media/slides/ch01_011.webp",
+          "title": "Холодный взгляд без улыбки"
+        },
+        {
+          "time": 84.8,
+          "src": "media/slides/ch01_012.webp",
+          "title": "Погоня в курортной толпе"
+        },
+        {
+          "time": 93.24,
+          "src": "media/slides/ch01_013.webp",
+          "title": "Застрявшее двадцать четвёртое июля"
+        },
+        {
+          "time": 105.82,
+          "src": "media/slides/ch01_014.webp",
+          "title": "Мама и Валентин на набережной"
+        },
+        {
+          "time": 111.22,
+          "src": "media/slides/ch01_015.webp",
+          "title": "Первое условие шантажа"
+        },
+        {
+          "time": 117.0,
+          "src": "media/slides/ch01_016.webp",
+          "title": "Заплыв в четыре утра (фаза 1: берег)"
+        },
+        {
+          "time": 121.8,
+          "src": "media/slides/ch01_017.webp",
+          "title": "Заплыв в четыре утра (фаза 2: у буйка)"
+        },
+        {
+          "time": 127.74,
+          "src": "media/slides/ch01_018.webp",
+          "title": "Ледяное предупреждение о близких"
+        },
+        {
+          "time": 134.72,
+          "src": "media/slides/ch01_019.webp",
+          "title": "Упавший будильник"
+        },
+        {
+          "time": 142.46,
+          "src": "media/slides/ch01_020.webp",
+          "title": "Встреча после промаха"
+        },
+        {
+          "time": 151.68,
+          "src": "media/slides/ch01_021.webp",
+          "title": "Скорая помощь у пляжа"
+        },
+        {
+          "time": 157.78,
+          "src": "media/slides/ch01_022.webp",
+          "title": "Бессонная ночь мамы в больнице"
+        },
+        {
+          "time": 162.66,
+          "src": "media/slides/ch01_023.webp",
+          "title": "Усвоенный урок на всю жизнь"
+        },
+        {
+          "time": 171.32,
+          "src": "media/slides/ch01_024.webp",
+          "title": "Вопрос ведущей: шантаж вместо приглашения"
+        },
+        {
+          "time": 179.78,
+          "src": "media/slides/ch01_025.webp",
+          "title": "Вопрос ведущей: круг номер два"
+        },
+        {
+          "time": 193.48,
+          "src": "media/slides/ch01_026.webp",
+          "title": "Приступ после возвращения с буйка"
+        },
+        {
+          "time": 201.6,
+          "src": "media/slides/ch01_027.webp",
+          "title": "Три тяжёлые золотые монеты"
+        },
+        {
+          "time": 211.18,
+          "src": "media/slides/ch01_028.webp",
+          "title": "Странный знак и ноль"
+        },
+        {
+          "time": 216.18,
+          "src": "media/slides/ch01_029.webp",
+          "title": "Приказ беречь каждую монету"
+        },
+        {
+          "time": 223.12,
+          "src": "media/slides/ch01_030.webp",
+          "title": "Тридцать семь летних монет"
+        },
+        {
+          "time": 227.08,
+          "src": "media/slides/ch01_031.webp",
+          "title": "Рассыпанное золото в поезде"
+        },
+        {
+          "time": 235.92,
+          "src": "media/slides/ch01_032.webp",
+          "title": "Сашка вырывает монету обратно"
+        },
+        {
+          "time": 240.52,
+          "src": "media/slides/ch01_033.webp",
+          "title": "Слово, которое не было сказано"
+        },
+        {
+          "time": 251.86,
+          "src": "media/slides/ch01_034.webp",
+          "title": "Вопрос ведущей: «молчание — золото»"
+        },
+        {
+          "time": 261.22,
+          "src": "media/slides/ch01_035.webp",
+          "title": "Вопрос ведущей: круг номер пять"
+        },
+        {
+          "time": 274.16,
+          "src": "media/slides/ch01_036.webp",
+          "title": "Возвращение в родной город"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c02_ch01_0",
+          "shortsCode": "Круг 2",
+          "time": 171.52,
+          "question": "Почему дар приходит к Сашке через шантаж и раньше, чем она к нему готова?",
+          "anchor": "Давайте остановимся здесь. Сашке всего шестнадцать, она не искала никакой",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c05_ch01_1",
+          "shortsCode": "Круг 5",
+          "time": 252.06,
+          "question": "«Молчание — золото»: почему Сашку рвёт золотыми монетами и что связывает монеты со Словом?",
+          "anchor": "Подумайте об этом образе. Пословица «молчание — золото» в романе",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Раздел 2. Год пробежек и дорога в Торпу",
+      "shortTitle": "Год пробежек и дорога в Торпу",
+      "duration": 263.3,
+      "audio": "media/chapters/ch02.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch02_001.webp",
+          "title": "Письмо от Валентина и домашнее тепло"
+        },
+        {
+          "time": 9.14,
+          "src": "media/slides/ch02_002.webp",
+          "title": "Тихое взрослое счастье"
+        },
+        {
+          "time": 12.74,
+          "src": "media/slides/ch02_003.webp",
+          "title": "Вечерний телефонный звонок"
+        },
+        {
+          "time": 18.38,
+          "src": "media/slides/ch02_004.webp",
+          "title": "Новый ритуал на выпускной год"
+        },
+        {
+          "time": 26.3,
+          "src": "media/slides/ch02_005.webp",
+          "title": "Пятичасовая пробежка по аллее"
+        },
+        {
+          "time": 35.46,
+          "src": "media/slides/ch02_006.webp",
+          "title": "Одноклассник Ваня Конев в парке"
+        },
+        {
+          "time": 42.88,
+          "src": "media/slides/ch02_007.webp",
+          "title": "Сашка грубо прогоняет Ваню"
+        },
+        {
+          "time": 47.64,
+          "src": "media/slides/ch02_008.webp",
+          "title": "Перелом руки в феврале"
+        },
+        {
+          "time": 55.1,
+          "src": "media/slides/ch02_009.webp",
+          "title": "Первая поблажка незнакомца"
+        },
+        {
+          "time": 60.1,
+          "src": "media/slides/ch02_010.webp",
+          "title": "Четыреста семьдесят две монеты"
+        },
+        {
+          "time": 73.0,
+          "src": "media/slides/ch02_011.webp",
+          "title": "Фарит снимает чёрные очки под липой"
+        },
+        {
+          "time": 82.2,
+          "src": "media/slides/ch02_012.webp",
+          "title": "Бумага о зачислении в Торпу"
+        },
+        {
+          "time": 93.28,
+          "src": "media/slides/ch02_013.webp",
+          "title": "Провал на экзаменах в обычный вуз"
+        },
+        {
+          "time": 101.12,
+          "src": "media/slides/ch02_014.webp",
+          "title": "Тяжёлая ссора дома"
+        },
+        {
+          "time": 111.02,
+          "src": "media/slides/ch02_015.webp",
+          "title": "Невозможность сказать правду"
+        },
+        {
+          "time": 114.82,
+          "src": "media/slides/ch02_016.webp",
+          "title": "Крохотная точка Торпы на автоатласе"
+        },
+        {
+          "time": 122.3,
+          "src": "media/slides/ch02_017.webp",
+          "title": "Одинокая посадка в ночной поезд"
+        },
+        {
+          "time": 130.42,
+          "src": "media/slides/ch02_018.webp",
+          "title": "Одна минута стоянки в Торпе"
+        },
+        {
+          "time": 134.32,
+          "src": "media/slides/ch02_019.webp",
+          "title": "Знакомство с Костей на перроне"
+        },
+        {
+          "time": 144.18,
+          "src": "media/slides/ch02_020.webp",
+          "title": "Чужая записка на дне чемодана"
+        },
+        {
+          "time": 154.24,
+          "src": "media/slides/ch02_021.webp",
+          "title": "Улица Сакко и Ванцетти, 12"
+        },
+        {
+          "time": 163.26,
+          "src": "media/slides/ch02_022.webp",
+          "title": "Холл под стеклянным куполом"
+        },
+        {
+          "time": 170.46,
+          "src": "media/slides/ch02_023.webp",
+          "title": "«Фарита девочка» в деканате"
+        },
+        {
+          "time": 181.52,
+          "src": "media/slides/ch02_024.webp",
+          "title": "Старое общежитие и вахтёр Витя"
+        },
+        {
+          "time": 188.56,
+          "src": "media/slides/ch02_025.webp",
+          "title": "Комната 21: Лиза и Оксана"
+        },
+        {
+          "time": 196.32,
+          "src": "media/slides/ch02_026.webp",
+          "title": "Знакомство за самогоном"
+        },
+        {
+          "time": 206.08,
+          "src": "media/slides/ch02_027.webp",
+          "title": "Странные старшекурсники в столовой"
+        },
+        {
+          "time": 215.64,
+          "src": "media/slides/ch02_028.webp",
+          "title": "Защитное покрытие глубокого быта"
+        },
+        {
+          "time": 227.92,
+          "src": "media/slides/ch02_029.webp",
+          "title": "Вопрос ведущей: порог комнаты 21"
+        },
+        {
+          "time": 242.6,
+          "src": "media/slides/ch02_030.webp",
+          "title": "Вопрос ведущей: круг номер три"
+        },
+        {
+          "time": 253.94,
+          "src": "media/slides/ch02_031.webp",
+          "title": "Сбор первокурсников в актовом зале"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c03_ch02_0",
+          "shortsCode": "Круг 3",
+          "time": 228.12,
+          "question": "Что ломает в человеке пересечение границы привычного мира — приезд в Торпу и общагу?",
+          "anchor": "Давайте остановимся на пороге комнаты двадцать один. Из Торпы спокойно",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "Раздел 3. Модуль, стереокартинка и обет молчания",
+      "shortTitle": "Модуль, стереокартинка и обет молчания",
+      "duration": 279.39,
+      "audio": "media/chapters/ch03.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch03_001.webp",
+          "title": "Чёрно-белый фильм и Гаудеамус"
+        },
+        {
+          "time": 11.68,
+          "src": "media/slides/ch03_002.webp",
+          "title": "Деление курса на группы"
+        },
+        {
+          "time": 20.98,
+          "src": "media/slides/ch03_003.webp",
+          "title": "Фарит — родной отец Кости"
+        },
+        {
+          "time": 30.34,
+          "src": "media/slides/ch03_004.webp",
+          "title": "Первая лекция Олега Борисовича Портнова"
+        },
+        {
+          "time": 41.46,
+          "src": "media/slides/ch03_005.webp",
+          "title": "Опыт с чёрным платком"
+        },
+        {
+          "time": 52.52,
+          "src": "media/slides/ch03_006.webp",
+          "title": "Мира, каким его воображают, нет"
+        },
+        {
+          "time": 56.96,
+          "src": "media/slides/ch03_007.webp",
+          "title": "Обманчивая кротость Портнова"
+        },
+        {
+          "time": 71.02,
+          "src": "media/slides/ch03_008.webp",
+          "title": "Отчисление с помещением в гроб"
+        },
+        {
+          "time": 82.66,
+          "src": "media/slides/ch03_009.webp",
+          "title": "Раздача «Текстового модуля»"
+        },
+        {
+          "time": 89.6,
+          "src": "media/slides/ch03_010.webp",
+          "title": "Страницы красной и чёрной абракадабры"
+        },
+        {
+          "time": 98.88,
+          "src": "media/slides/ch03_011.webp",
+          "title": "Головная боль от зубрёжки"
+        },
+        {
+          "time": 110.78,
+          "src": "media/slides/ch03_012.webp",
+          "title": "Индивидуальные занятия в 38-й аудитории"
+        },
+        {
+          "time": 121.46,
+          "src": "media/slides/ch03_013.webp",
+          "title": "Обычные пары: философия и Платон"
+        },
+        {
+          "time": 134.94,
+          "src": "media/slides/ch03_014.webp",
+          "title": "Вопрос Кости о тенях идей"
+        },
+        {
+          "time": 143.02,
+          "src": "media/slides/ch03_015.webp",
+          "title": "Обет молчания"
+        },
+        {
+          "time": 150.7,
+          "src": "media/slides/ch03_016.webp",
+          "title": "Телеграмма маме"
+        },
+        {
+          "time": 154.76,
+          "src": "media/slides/ch03_017.webp",
+          "title": "Тишина читального зала библиотеки"
+        },
+        {
+          "time": 163.0,
+          "src": "media/slides/ch03_018.webp",
+          "title": "Прорыв сквозь рябь (фаза 1: расфокус)"
+        },
+        {
+          "time": 170.3,
+          "src": "media/slides/ch03_019.webp",
+          "title": "Голубое свечение Слова (фаза 2: чудо)"
+        },
+        {
+          "time": 183.16,
+          "src": "media/slides/ch03_020.webp",
+          "title": "Скрытая цитата без имени автора"
+        },
+        {
+          "time": 187.78,
+          "src": "media/slides/ch03_021.webp",
+          "title": "Толстой, Гаршин и дом со львами"
+        },
+        {
+          "time": 204.74,
+          "src": "media/slides/ch03_022.webp",
+          "title": "Тетради со стереокартинками на почте"
+        },
+        {
+          "time": 211.44,
+          "src": "media/slides/ch03_023.webp",
+          "title": "Глядеть сквозь лист, как сквозь стекло"
+        },
+        {
+          "time": 221.56,
+          "src": "media/slides/ch03_024.webp",
+          "title": "Вопрос ведущей: эффект стереокартинки"
+        },
+        {
+          "time": 234.02,
+          "src": "media/slides/ch03_025.webp",
+          "title": "Вопрос ведущей: круг номер четыре"
+        },
+        {
+          "time": 247.7,
+          "src": "media/slides/ch03_026.webp",
+          "title": "Истерика Лизы Павленко в комнате 21"
+        },
+        {
+          "time": 258.3,
+          "src": "media/slides/ch03_027.webp",
+          "title": "Лиза шагает в окно второго этажа"
+        },
+        {
+          "time": 263.78,
+          "src": "media/slides/ch03_028.webp",
+          "title": "Падение в кучу сырых листьев"
+        },
+        {
+          "time": 269.3,
+          "src": "media/slides/ch03_029.webp",
+          "title": "Красный задачник и кабинет горбуна Стерха"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c04_ch03_0",
+          "shortsCode": "Круг 4",
+          "time": 221.76,
+          "question": "Эффект стереокартинки: зачем на первых курсах заставляют зубрить «абракадабру» модулей, в которую вшиты Ле Гуин, Толстой, Гаршин, Аристотель — и сама Сашка?",
+          "anchor": "Давайте остановимся у этой стереокартинки. Почему на первых курсах студентов",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "Раздел 4. Первая сессия и пощёчина Косте",
+      "shortTitle": "Первая сессия и пощёчина Косте",
+      "duration": 249.84,
+      "audio": "media/chapters/ch04.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch04_001.webp",
+          "title": "Зима и первые срывы в Торпе"
+        },
+        {
+          "time": 3.32,
+          "src": "media/slides/ch04_002.webp",
+          "title": "Студенческие посиделки на дымной кухне"
+        },
+        {
+          "time": 10.3,
+          "src": "media/slides/ch04_003.webp",
+          "title": "Обрыв близости и золотые монеты"
+        },
+        {
+          "time": 16.32,
+          "src": "media/slides/ch04_004.webp",
+          "title": "Сухой закон и штрафные задания Портнова"
+        },
+        {
+          "time": 21.8,
+          "src": "media/slides/ch04_005.webp",
+          "title": "Проспанное занятие и закрытая дверь"
+        },
+        {
+          "time": 28.8,
+          "src": "media/slides/ch04_006.webp",
+          "title": "Звонок мамы о сломанном пальце"
+        },
+        {
+          "time": 36.3,
+          "src": "media/slides/ch04_007.webp",
+          "title": "Бессонная ночь прорыва (фаза 1: страх)"
+        },
+        {
+          "time": 44.3,
+          "src": "media/slides/ch04_008.webp",
+          "title": "Обещание зачёта автоматом (фаза 2: победа)"
+        },
+        {
+          "time": 50.4,
+          "src": "media/slides/ch04_009.webp",
+          "title": "Спор с Лизой о ста долларах"
+        },
+        {
+          "time": 58.3,
+          "src": "media/slides/ch04_010.webp",
+          "title": "Вспышка слепоты и ярости от перегрузки"
+        },
+        {
+          "time": 67.02,
+          "src": "media/slides/ch04_011.webp",
+          "title": "Пятёрка автоматом и провал друзей"
+        },
+        {
+          "time": 75.26,
+          "src": "media/slides/ch04_012.webp",
+          "title": "Костя в слезах над телеграммой"
+        },
+        {
+          "time": 84.44,
+          "src": "media/slides/ch04_013.webp",
+          "title": "Костя сломан после похорон"
+        },
+        {
+          "time": 91.14,
+          "src": "media/slides/ch04_014.webp",
+          "title": "Захар объясняет законы Торпы"
+        },
+        {
+          "time": 97.22,
+          "src": "media/slides/ch04_015.webp",
+          "title": "«Отчислили… совсем отчислили»"
+        },
+        {
+          "time": 105.36,
+          "src": "media/slides/ch04_016.webp",
+          "title": "История сломанной студентки"
+        },
+        {
+          "time": 115.42,
+          "src": "media/slides/ch04_017.webp",
+          "title": "«Нет такого понятия: милость»"
+        },
+        {
+          "time": 123.52,
+          "src": "media/slides/ch04_018.webp",
+          "title": "Вопрос ведущей: мир без милости"
+        },
+        {
+          "time": 135.7,
+          "src": "media/slides/ch04_019.webp",
+          "title": "Вопрос ведущей: круг номер семь"
+        },
+        {
+          "time": 147.58,
+          "src": "media/slides/ch04_020.webp",
+          "title": "Сашка остаётся ради Кости"
+        },
+        {
+          "time": 160.98,
+          "src": "media/slides/ch04_021.webp",
+          "title": "Пощёчина из отчаянного страха"
+        },
+        {
+          "time": 169.44,
+          "src": "media/slides/ch04_022.webp",
+          "title": "Утренний прорыв Кости"
+        },
+        {
+          "time": 171.98,
+          "src": "media/slides/ch04_023.webp",
+          "title": "Пересдача тринадцатого января"
+        },
+        {
+          "time": 180.4,
+          "src": "media/slides/ch04_024.webp",
+          "title": "Вызов к Портнову в 38-ю аудиторию"
+        },
+        {
+          "time": 190.72,
+          "src": "media/slides/ch04_025.webp",
+          "title": "«За что ты била этого лентяя?»"
+        },
+        {
+          "time": 202.22,
+          "src": "media/slides/ch04_026.webp",
+          "title": "«Фарит делает то же самое. На своём уровне»"
+        },
+        {
+          "time": 209.96,
+          "src": "media/slides/ch04_027.webp",
+          "title": "Вопрос ведущей: совпадение с Фаритом"
+        },
+        {
+          "time": 220.82,
+          "src": "media/slides/ch04_028.webp",
+          "title": "Вопрос ведущей: круг номер восемь"
+        },
+        {
+          "time": 232.88,
+          "src": "media/slides/ch04_029.webp",
+          "title": "Белый Ниссан Фарита в зимней темноте"
+        },
+        {
+          "time": 246.86,
+          "src": "media/slides/ch04_030.webp",
+          "title": "Впереди зимние каникулы дома"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c07_ch04_0",
+          "shortsCode": "Круг 7",
+          "time": 123.72,
+          "question": "«В этом учебном заведении нет такого понятия: милость»: что старше и сильнее — страх или воля?",
+          "anchor": "Давайте остановимся в этой точке. Здесь не прощают даже горя",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c08_ch04_1",
+          "shortsCode": "Круг 8",
+          "time": 210.16,
+          "question": "Почему студенты сами втягиваются в систему — и почему отчаянная пощёчина Косте звучит в унисон с методами Фарита?",
+          "anchor": "Почувствуйте всю жуть этой минуты. Сашка вовсе не стала жестокой",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "Раздел 5. Зимние каникулы и кровь на снегу",
+      "shortTitle": "Зимние каникулы и кровь на снегу",
+      "duration": 221.19,
+      "audio": "media/chapters/ch05.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch05_001.webp",
+          "title": "Встреча с мамой и Валентином дома"
+        },
+        {
+          "time": 15.38,
+          "src": "media/slides/ch05_002.webp",
+          "title": "Пустота и тоска по ритму Торпы"
+        },
+        {
+          "time": 27.08,
+          "src": "media/slides/ch05_003.webp",
+          "title": "Встреча с Ваней Коневым на катке"
+        },
+        {
+          "time": 39.64,
+          "src": "media/slides/ch05_004.webp",
+          "title": "«Ты наркотиками не балуешься?»"
+        },
+        {
+          "time": 46.3,
+          "src": "media/slides/ch05_005.webp",
+          "title": "Нападение в тёмном зимнем дворе"
+        },
+        {
+          "time": 52.62,
+          "src": "media/slides/ch05_006.webp",
+          "title": "Сашка нарушает запрет Портнова"
+        },
+        {
+          "time": 57.96,
+          "src": "media/slides/ch05_007.webp",
+          "title": "Кровь на синем снегу и телефон-автомат"
+        },
+        {
+          "time": 69.98,
+          "src": "media/slides/ch05_008.webp",
+          "title": "Невысказанный крик перед отъездом"
+        },
+        {
+          "time": 81.7,
+          "src": "media/slides/ch05_009.webp",
+          "title": "Новая горсть золотых монет"
+        },
+        {
+          "time": 86.94,
+          "src": "media/slides/ch05_010.webp",
+          "title": "Вопрос ведущей: чужая в родном доме"
+        },
+        {
+          "time": 95.58,
+          "src": "media/slides/ch05_011.webp",
+          "title": "Вопрос ведущей: круг номер пятнадцать"
+        },
+        {
+          "time": 109.48,
+          "src": "media/slides/ch05_012.webp",
+          "title": "Волна деструкции и «Красный цветок»"
+        },
+        {
+          "time": 128.76,
+          "src": "media/slides/ch05_013.webp",
+          "title": "Вишнёвый сад перед грозой (фаза 1: трава)"
+        },
+        {
+          "time": 136.8,
+          "src": "media/slides/ch05_014.webp",
+          "title": "Слово, сказанное солнечным светом (фаза 2: выход)"
+        },
+        {
+          "time": 145.16,
+          "src": "media/slides/ch05_015.webp",
+          "title": "Августовский отпуск и страх мамы"
+        },
+        {
+          "time": 159.18,
+          "src": "media/slides/ch05_016.webp",
+          "title": "Конец прежней детской комнаты"
+        },
+        {
+          "time": 166.94,
+          "src": "media/slides/ch05_017.webp",
+          "title": "Мама как последний якорь и поводок"
+        },
+        {
+          "time": 178.22,
+          "src": "media/slides/ch05_018.webp",
+          "title": "Разучилась плакать"
+        },
+        {
+          "time": 183.46,
+          "src": "media/slides/ch05_019.webp",
+          "title": "Вопрос ведущей: любовь как якорь и заложничество"
+        },
+        {
+          "time": 199.52,
+          "src": "media/slides/ch05_020.webp",
+          "title": "Вопрос ведущей: круг номер двенадцать"
+        },
+        {
+          "time": 213.3,
+          "src": "media/slides/ch05_021.webp",
+          "title": "Первое сентября второго курса"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c15_ch05_0",
+          "shortsCode": "Круг 15",
+          "time": 87.14,
+          "question": "Два мира (Торпа и прежний дом): почему Сашка перестаёт помещаться в нормальную жизнь рядом с Ваней Коневым, Лизой и Оксаной?",
+          "anchor": "Давайте остановимся на этом возвращении домой. Торпа находится в нескольких",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c12_ch05_1",
+          "shortsCode": "Круг 12",
+          "time": 183.66,
+          "question": "Сашка и мама: почему любовь к матери одновременно спасает Сашку и делает её заложницей?",
+          "anchor": "Остановимся у этого узла. Любовь к маме — единственное, что",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Раздел 6. Второй курс, Стерх и слом тела",
+      "shortTitle": "Второй курс, Стерх и слом тела",
+      "duration": 243.44,
+      "audio": "media/chapters/ch06.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch06_001.webp",
+          "title": "Николай Валерьевич Стерх на кафедре"
+        },
+        {
+          "time": 10.64,
+          "src": "media/slides/ch06_002.webp",
+          "title": "Мягкая улыбка Стерха"
+        },
+        {
+          "time": 22.0,
+          "src": "media/slides/ch06_003.webp",
+          "title": "Особые данные Сашки"
+        },
+        {
+          "time": 34.58,
+          "src": "media/slides/ch06_004.webp",
+          "title": "Страх Сашки о зимней драке"
+        },
+        {
+          "time": 44.8,
+          "src": "media/slides/ch06_005.webp",
+          "title": "Надорванная материальная составляющая"
+        },
+        {
+          "time": 53.9,
+          "src": "media/slides/ch06_006.webp",
+          "title": "План на три семестра"
+        },
+        {
+          "time": 64.68,
+          "src": "media/slides/ch06_007.webp",
+          "title": "CD-плеер с диском тишины"
+        },
+        {
+          "time": 72.8,
+          "src": "media/slides/ch06_008.webp",
+          "title": "Клинический совет Стерха"
+        },
+        {
+          "time": 90.32,
+          "src": "media/slides/ch06_009.webp",
+          "title": "Паника от диска тишины"
+        },
+        {
+          "time": 99.36,
+          "src": "media/slides/ch06_010.webp",
+          "title": "«Рабыня формы, гипсовая отливка»"
+        },
+        {
+          "time": 114.72,
+          "src": "media/slides/ch06_011.webp",
+          "title": "Вопрос ведущей: унижение тела"
+        },
+        {
+          "time": 133.12,
+          "src": "media/slides/ch06_012.webp",
+          "title": "Вопрос ведущей: круг номер девять"
+        },
+        {
+          "time": 145.36,
+          "src": "media/slides/ch06_013.webp",
+          "title": "Попытка сменить куратора через Дениса"
+        },
+        {
+          "time": 155.54,
+          "src": "media/slides/ch06_014.webp",
+          "title": "«Нет никакой Лилии Поповой. Это — тоже вы»"
+        },
+        {
+          "time": 168.9,
+          "src": "media/slides/ch06_015.webp",
+          "title": "Фарит — грамматическое правило"
+        },
+        {
+          "time": 180.02,
+          "src": "media/slides/ch06_016.webp",
+          "title": "Портнов — овеществлённая функция"
+        },
+        {
+          "time": 187.26,
+          "src": "media/slides/ch06_017.webp",
+          "title": "Стальные перья под пиджаком Стерха"
+        },
+        {
+          "time": 197.94,
+          "src": "media/slides/ch06_018.webp",
+          "title": "Вопрос ведущей: цена наставников"
+        },
+        {
+          "time": 213.84,
+          "src": "media/slides/ch06_019.webp",
+          "title": "Вопрос ведущей: круг номер шесть"
+        },
+        {
+          "time": 222.64,
+          "src": "media/slides/ch06_020.webp",
+          "title": "Отчаяние и прощание с Костей"
+        },
+        {
+          "time": 230.8,
+          "src": "media/slides/ch06_021.webp",
+          "title": "На деревянном мостике над холодной рекой"
+        },
+        {
+          "time": 237.56,
+          "src": "media/slides/ch06_022.webp",
+          "title": "Падение в воду и знакомство с Егором"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c09_ch06_0",
+          "shortsCode": "Круг 9",
+          "time": 114.92,
+          "question": "Зачем дорога к «идеальному Слову» проходит через слом и унижение тела (заплывы нагишом, крылья в туалете поезда и совет Стерха о девственности)?",
+          "anchor": "Давайте остановимся на этом разговоре. Дорога к чистому, идеальному Слову",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c06_ch06_1",
+          "shortsCode": "Круг 6",
+          "time": 198.14,
+          "question": "«Никогда не было человеком»: кто учит в школе Высшего — и чем заплатили сами учителя (Фарит, Портнов, Стерх)?",
+          "anchor": "Остановимся и посмотрим на самих учителей. Кто ведёт учеников в",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "Раздел 7. Чёрный альбом и «колечко» шестнадцатого декабря",
+      "shortTitle": "Чёрный альбом и «колечко» 16 декабря",
+      "duration": 263.38,
+      "audio": "media/chapters/ch07.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch07_001.webp",
+          "title": "Первокурсник Егор"
+        },
+        {
+          "time": 9.86,
+          "src": "media/slides/ch07_002.webp",
+          "title": "Липовый чай и два часа разговора"
+        },
+        {
+          "time": 23.6,
+          "src": "media/slides/ch07_003.webp",
+          "title": "Полночь у двенадцатой комнаты"
+        },
+        {
+          "time": 30.08,
+          "src": "media/slides/ch07_004.webp",
+          "title": "В институте за руку, в зелёной рубашке"
+        },
+        {
+          "time": 35.24,
+          "src": "media/slides/ch07_005.webp",
+          "title": "Язвительное замечание Лизы"
+        },
+        {
+          "time": 45.24,
+          "src": "media/slides/ch07_006.webp",
+          "title": "Чёрный глянцевый альбом Стерха"
+        },
+        {
+          "time": 53.78,
+          "src": "media/slides/ch07_007.webp",
+          "title": "Кофейные существа-крестики из черноты"
+        },
+        {
+          "time": 61.54,
+          "src": "media/slides/ch07_008.webp",
+          "title": "Студенческая свадьба Кости и Жени"
+        },
+        {
+          "time": 79.06,
+          "src": "media/slides/ch07_009.webp",
+          "title": "«Давай сбежим» под дождём"
+        },
+        {
+          "time": 85.42,
+          "src": "media/slides/ch07_010.webp",
+          "title": "Звонок Валентина о родах двенадцатого января"
+        },
+        {
+          "time": 94.96,
+          "src": "media/slides/ch07_011.webp",
+          "title": "Временное «кольцо» в подземном коридоре"
+        },
+        {
+          "time": 108.24,
+          "src": "media/slides/ch07_012.webp",
+          "title": "Бесконечное шестнадцатое декабря"
+        },
+        {
+          "time": 121.68,
+          "src": "media/slides/ch07_013.webp",
+          "title": "Повторяющееся предложение Егора"
+        },
+        {
+          "time": 127.84,
+          "src": "media/slides/ch07_014.webp",
+          "title": "Пауза «без завтра»"
+        },
+        {
+          "time": 139.02,
+          "src": "media/slides/ch07_015.webp",
+          "title": "Костя помогает шагнуть в чёрный альбом"
+        },
+        {
+          "time": 146.8,
+          "src": "media/slides/ch07_016.webp",
+          "title": "Мучительный вопрос в холодном поту"
+        },
+        {
+          "time": 154.9,
+          "src": "media/slides/ch07_017.webp",
+          "title": "Вопрос ведущей: бегство в паузу"
+        },
+        {
+          "time": 167.68,
+          "src": "media/slides/ch07_018.webp",
+          "title": "Вопрос ведущей: круг номер десять"
+        },
+        {
+          "time": 182.36,
+          "src": "media/slides/ch07_019.webp",
+          "title": "Резкий рывок отличницы (фаза 1: скорость)"
+        },
+        {
+          "time": 194.8,
+          "src": "media/slides/ch07_020.webp",
+          "title": "Привычка «хорошей девочки-отличницы» (фаза 2: лидер)"
+        },
+        {
+          "time": 208.34,
+          "src": "media/slides/ch07_021.webp",
+          "title": "Хитин на коже и ярость Стерха"
+        },
+        {
+          "time": 220.92,
+          "src": "media/slides/ch07_022.webp",
+          "title": "Вопрос ведущей: внутренний союзник системы"
+        },
+        {
+          "time": 246.16,
+          "src": "media/slides/ch07_023.webp",
+          "title": "Торпа как недопроявленная фотография"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c10_ch07_0",
+          "shortsCode": "Круг 10",
+          "time": 155.1,
+          "question": "Бегство от особенности: зачем Сашка оказывается в «колечке» с Егором — и что удерживает рассудок?",
+          "anchor": "Давайте остановимся внутри этого повторяющегося дня. Сашка пытается спрятаться от",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c18_ch07_1",
+          "shortsCode": "Круг 18",
+          "time": 221.12,
+          "question": "Внутренний круг 1 (внутренняя норма): как «хорошая девочка-отличница» внутри Сашки становится главным союзником системы?",
+          "anchor": "Остановимся и заглянем внутрь самой Сашки. Мы привыкли винить во",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "Раздел 8. Крылья в поезде, зачёт и прощание Захара",
+      "shortTitle": "Крылья в поезде, зачёт и прощание Захара",
+      "duration": 254.76,
+      "audio": "media/chapters/ch08.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch08_001.webp",
+          "title": "Новогодний капустник в актовом зале"
+        },
+        {
+          "time": 12.3,
+          "src": "media/slides/ch08_002.webp",
+          "title": "Захар заходит в радиорубку"
+        },
+        {
+          "time": 24.92,
+          "src": "media/slides/ch08_003.webp",
+          "title": "Прощание Захара на трёхногом табурете"
+        },
+        {
+          "time": 40.12,
+          "src": "media/slides/ch08_004.webp",
+          "title": "Пустой табурет под Турецкий марш"
+        },
+        {
+          "time": 45.62,
+          "src": "media/slides/ch08_005.webp",
+          "title": "«Самохина, лидер курса, так держать»"
+        },
+        {
+          "time": 66.74,
+          "src": "media/slides/ch08_006.webp",
+          "title": "Зачёт у Стерха и рождение брата"
+        },
+        {
+          "time": 77.12,
+          "src": "media/slides/ch08_007.webp",
+          "title": "Закрытые двери актового зала 13 января"
+        },
+        {
+          "time": 83.38,
+          "src": "media/slides/ch08_008.webp",
+          "title": "Ночной поезд домой (фаза 1: тамбур)"
+        },
+        {
+          "time": 90.8,
+          "src": "media/slides/ch08_009.webp",
+          "title": "Прорезаются крылья (фаза 2: метаморфоза)"
+        },
+        {
+          "time": 99.62,
+          "src": "media/slides/ch08_010.webp",
+          "title": "Дома с новорождённым Валечкой"
+        },
+        {
+          "time": 111.24,
+          "src": "media/slides/ch08_011.webp",
+          "title": "Крылья на воле в ночном тамбуре (фаза 3:"
+        },
+        {
+          "time": 124.1,
+          "src": "media/slides/ch08_012.webp",
+          "title": "«Захар срезался» в вестибюле"
+        },
+        {
+          "time": 133.38,
+          "src": "media/slides/ch08_013.webp",
+          "title": "Исчезновение Захара"
+        },
+        {
+          "time": 140.42,
+          "src": "media/slides/ch08_014.webp",
+          "title": "Незаживающая трещина между Сашкой и Костей"
+        },
+        {
+          "time": 153.66,
+          "src": "media/slides/ch08_015.webp",
+          "title": "Напряжённый взгляд Кости"
+        },
+        {
+          "time": 160.56,
+          "src": "media/slides/ch08_016.webp",
+          "title": "Вопрос ведущей: любовь двух «слов»"
+        },
+        {
+          "time": 183.2,
+          "src": "media/slides/ch08_017.webp",
+          "title": "Неожиданная любовь к учёбе"
+        },
+        {
+          "time": 195.54,
+          "src": "media/slides/ch08_018.webp",
+          "title": "Страсть первооткрывателя"
+        },
+        {
+          "time": 204.98,
+          "src": "media/slides/ch08_019.webp",
+          "title": "«Какая красота… оно само»"
+        },
+        {
+          "time": 218.6,
+          "src": "media/slides/ch08_020.webp",
+          "title": "Вопрос ведущей: парадокс азарта"
+        },
+        {
+          "time": 241.42,
+          "src": "media/slides/ch08_021.webp",
+          "title": "Жёлтый свитер Иры и опасная черта"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c13_ch08_0",
+          "shortsCode": "Круг 13",
+          "time": 160.76,
+          "question": "Сашка и Костя Коженников: может ли выжить любовь между «словом» и «местоимением»?",
+          "anchor": "Давайте остановимся на их линии. Сашка и Костя прошли вместе",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c19_ch08_1",
+          "shortsCode": "Круг 19",
+          "time": 218.8,
+          "question": "Внутренний круг 2 (импульс к новому): откуда берётся подлинный азарт и радость полёта, если тебя загнали сюда кнутом?",
+          "anchor": "Подумайте об этом парадоксе. Сашку загнали в Торпу шантажом и",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "Раздел 9. «Я понятие. Не человек» и сожжённая Любовь",
+      "shortTitle": "«Я понятие. Не человек» и сожжённая Любовь",
+      "duration": 253.5,
+      "audio": "media/chapters/ch09.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch09_001.webp",
+          "title": "Существо с другой планеты"
+        },
+        {
+          "time": 4.96,
+          "src": "media/slides/ch09_002.webp",
+          "title": "Спор с монологом Джульетты"
+        },
+        {
+          "time": 16.24,
+          "src": "media/slides/ch09_003.webp",
+          "title": "«Весь мир — текст»"
+        },
+        {
+          "time": 24.68,
+          "src": "media/slides/ch09_004.webp",
+          "title": "«Я понятие. Не человек»"
+        },
+        {
+          "time": 37.86,
+          "src": "media/slides/ch09_005.webp",
+          "title": "«Мне интересно быть понятием. Я расту»"
+        },
+        {
+          "time": 43.72,
+          "src": "media/slides/ch09_006.webp",
+          "title": "Ледяной ответ о Егоре"
+        },
+        {
+          "time": 56.1,
+          "src": "media/slides/ch09_007.webp",
+          "title": "«Ты держись. Тебе больше всех достаётся»"
+        },
+        {
+          "time": 61.84,
+          "src": "media/slides/ch09_008.webp",
+          "title": "«Вы уже слово… Повеление, приказ»"
+        },
+        {
+          "time": 70.22,
+          "src": "media/slides/ch09_009.webp",
+          "title": "Вопрос ведущей: ослепительная деструкция"
+        },
+        {
+          "time": 83.38,
+          "src": "media/slides/ch09_010.webp",
+          "title": "Вопрос ведущей: круг номер шестнадцать"
+        },
+        {
+          "time": 98.94,
+          "src": "media/slides/ch09_011.webp",
+          "title": "Егор и рыжая Ира в столовой"
+        },
+        {
+          "time": 113.16,
+          "src": "media/slides/ch09_012.webp",
+          "title": "Страх Иры перед новой Сашкой"
+        },
+        {
+          "time": 122.08,
+          "src": "media/slides/ch09_013.webp",
+          "title": "Повелитель и сослагатель: штамп и сургуч"
+        },
+        {
+          "time": 142.02,
+          "src": "media/slides/ch09_014.webp",
+          "title": "Катастрофа в комнате 21 (фаза 1: скорость)"
+        },
+        {
+          "time": 153.8,
+          "src": "media/slides/ch09_015.webp",
+          "title": "Изъявленная и сожжённая Любовь (фаза 2: огонь)"
+        },
+        {
+          "time": 163.84,
+          "src": "media/slides/ch09_016.webp",
+          "title": "Жесточайший разнос Стерха"
+        },
+        {
+          "time": 181.42,
+          "src": "media/slides/ch09_017.webp",
+          "title": "Угроза взбунтовавшейся материи"
+        },
+        {
+          "time": 188.12,
+          "src": "media/slides/ch09_018.webp",
+          "title": "Ужас в глазах Кости"
+        },
+        {
+          "time": 199.9,
+          "src": "media/slides/ch09_019.webp",
+          "title": "Маленький розовый телефон-якорь"
+        },
+        {
+          "time": 208.7,
+          "src": "media/slides/ch09_020.webp",
+          "title": "Вопрос ведущей: испытание властью"
+        },
+        {
+          "time": 232.62,
+          "src": "media/slides/ch09_021.webp",
+          "title": "Вопрос ведущей: круг номер семнадцать"
+        },
+        {
+          "time": 241.54,
+          "src": "media/slides/ch09_022.webp",
+          "title": "Ночной полёт над крышами Торпы"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c16_ch09_0",
+          "shortsCode": "Круг 16",
+          "time": 70.42,
+          "question": "«Деструкция»: почему система счищает любовь и страх как «мелочи» — и что остаётся от человека, когда он становится «понятием»?",
+          "anchor": "Остановимся в этой холодной, ослепительной точке. Система называет этот этап",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c17_ch09_1",
+          "shortsCode": "Круг 17",
+          "time": 208.9,
+          "question": "«Штамп и сургуч» и проверка дара: что случается, когда ученик-жертва сам получает власть повелевать (хулиганы, Егор и сожжённая «Любовь»)?",
+          "anchor": "Давайте остановимся после этой сожжённой Любви. Вся первая половина романа",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Раздел 10. Третий курс: время, Стерх и овеществлённая функция",
+      "shortTitle": "Третий курс: время и функция",
+      "duration": 271.02,
+      "audio": "media/chapters/ch10.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch10_001.webp",
+          "title": "Три дня дома в августе"
+        },
+        {
+          "time": 11.48,
+          "src": "media/slides/ch10_002.webp",
+          "title": "Отчаянный спор мамы об обратном билете"
+        },
+        {
+          "time": 22.52,
+          "src": "media/slides/ch10_003.webp",
+          "title": "Прожжённая детская рубашечка"
+        },
+        {
+          "time": 29.64,
+          "src": "media/slides/ch10_004.webp",
+          "title": "Третий курс: Лиза в «монастырском дизайне»"
+        },
+        {
+          "time": 44.9,
+          "src": "media/slides/ch10_005.webp",
+          "title": "«Там, где Захар»"
+        },
+        {
+          "time": 58.82,
+          "src": "media/slides/ch10_006.webp",
+          "title": "Неожиданный приезд мамы в Торпу"
+        },
+        {
+          "time": 65.48,
+          "src": "media/slides/ch10_007.webp",
+          "title": "Звонок розового телефона о Валечке"
+        },
+        {
+          "time": 80.52,
+          "src": "media/slides/ch10_008.webp",
+          "title": "Ночной вокзал и белый Ниссан Фарита"
+        },
+        {
+          "time": 96.92,
+          "src": "media/slides/ch10_009.webp",
+          "title": "«Время — понятие грамматическое»"
+        },
+        {
+          "time": 116.8,
+          "src": "media/slides/ch10_010.webp",
+          "title": "Закольцованный снежок на Луговой (фаза 1: бросок)"
+        },
+        {
+          "time": 123.3,
+          "src": "media/slides/ch10_011.webp",
+          "title": "Замерший дым сигареты (фаза 2: остановка)"
+        },
+        {
+          "time": 129.44,
+          "src": "media/slides/ch10_012.webp",
+          "title": "«Язык созидания не знает времени»"
+        },
+        {
+          "time": 136.98,
+          "src": "media/slides/ch10_013.webp",
+          "title": "Вопрос ведущей: замерший снежок"
+        },
+        {
+          "time": 156.7,
+          "src": "media/slides/ch10_014.webp",
+          "title": "Прозрение: Портнов — овеществлённая функция"
+        },
+        {
+          "time": 168.6,
+          "src": "media/slides/ch10_015.webp",
+          "title": "«Но я была человеком. Я была ребёнком»"
+        },
+        {
+          "time": 178.74,
+          "src": "media/slides/ch10_016.webp",
+          "title": "Память бабочки о гусенице"
+        },
+        {
+          "time": 185.68,
+          "src": "media/slides/ch10_017.webp",
+          "title": "Вопрос ведущей: тихий внутренний регулятор"
+        },
+        {
+          "time": 211.04,
+          "src": "media/slides/ch10_018.webp",
+          "title": "Девятнадцать третьекурсников в 14-й аудитории"
+        },
+        {
+          "time": 218.86,
+          "src": "media/slides/ch10_019.webp",
+          "title": "Регламент 13 января от Стерха"
+        },
+        {
+          "time": 237.12,
+          "src": "media/slides/ch10_020.webp",
+          "title": "Вопрос ведущей: нужны ли «фантики» фантастики?"
+        },
+        {
+          "time": 263.78,
+          "src": "media/slides/ch10_021.webp",
+          "title": "Декабрьский снег — месяц до экзамена"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c11_ch10_0",
+          "shortsCode": "Круг 11",
+          "time": 137.18,
+          "question": "«Время — понятие грамматическое»: зачем в школе Высшего учат останавливать время — и почему жизнь без «завтра» страшнее страха?",
+          "anchor": "Давайте остановимся на этом замершем снежке. Зачем в школе Высшего",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c20_ch10_1",
+          "shortsCode": "Круг 20",
+          "time": 185.88,
+          "question": "Внутренний круг 3 (внутренний регулятор): что внутри Сашки не даёт ей до конца раствориться в «части речи»?",
+          "anchor": "Послушайте эту фразу: «Но я была человеком. Я была ребенком».",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c21_ch10_2",
+          "shortsCode": "Круг 21",
+          "time": 237.32,
+          "question": "Нужны ли здесь «фантики» фантастики и Гипертекста — можно ли рассказать ту же историю без них?",
+          "anchor": "Перед нами уже чистая метафизика — крылья, остановка времени, слова,",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "Раздел 11. Местоимение, сон о Захаре и канун экзамена",
+      "shortTitle": "Местоимение, сон о Захаре и канун экзамена",
+      "duration": 279.71,
+      "audio": "media/chapters/ch11.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch11_001.webp",
+          "title": "Новогодний капустник 30 декабря"
+        },
+        {
+          "time": 5.74,
+          "src": "media/slides/ch11_002.webp",
+          "title": "Воспоминание о Захаре на сцене"
+        },
+        {
+          "time": 23.16,
+          "src": "media/slides/ch11_003.webp",
+          "title": "Уход на морозную улицу"
+        },
+        {
+          "time": 27.14,
+          "src": "media/slides/ch11_004.webp",
+          "title": "Телефонный разговор Кости с отцом"
+        },
+        {
+          "time": 38.5,
+          "src": "media/slides/ch11_005.webp",
+          "title": "«Ты знаешь, что я — местоимение?»"
+        },
+        {
+          "time": 54.44,
+          "src": "media/slides/ch11_006.webp",
+          "title": "Наследник правила страха"
+        },
+        {
+          "time": 69.8,
+          "src": "media/slides/ch11_007.webp",
+          "title": "Модуль восьмого уровня: миф о пещере"
+        },
+        {
+          "time": 81.96,
+          "src": "media/slides/ch11_008.webp",
+          "title": "Попытка спасти Егора на зачёте"
+        },
+        {
+          "time": 100.36,
+          "src": "media/slides/ch11_009.webp",
+          "title": "Сон о подземелье с золотыми монетами"
+        },
+        {
+          "time": 114.84,
+          "src": "media/slides/ch11_010.webp",
+          "title": "Тысяча лет чистки слов"
+        },
+        {
+          "time": 122.1,
+          "src": "media/slides/ch11_011.webp",
+          "title": "Ноль превращается в знак бесконечности"
+        },
+        {
+          "time": 131.56,
+          "src": "media/slides/ch11_012.webp",
+          "title": "«Здесь нет четвёртого измерения»"
+        },
+        {
+          "time": 141.6,
+          "src": "media/slides/ch11_013.webp",
+          "title": "Вопрос ведущей: цена рождения со-творца"
+        },
+        {
+          "time": 166.48,
+          "src": "media/slides/ch11_014.webp",
+          "title": "Нарядная ёлка напротив каменных львов"
+        },
+        {
+          "time": 177.46,
+          "src": "media/slides/ch11_015.webp",
+          "title": "Вечерний звонок: жар у Валечки"
+        },
+        {
+          "time": 192.88,
+          "src": "media/slides/ch11_016.webp",
+          "title": "Трагическая фигура Фарита"
+        },
+        {
+          "time": 207.12,
+          "src": "media/slides/ch11_017.webp",
+          "title": "Две пристальные звезды вместо чёрных стёкол"
+        },
+        {
+          "time": 213.84,
+          "src": "media/slides/ch11_018.webp",
+          "title": "Вопрос ведущей: линия Сашки и Фарита"
+        },
+        {
+          "time": 239.56,
+          "src": "media/slides/ch11_019.webp",
+          "title": "Другие ученики страшных школ"
+        },
+        {
+          "time": 257.78,
+          "src": "media/slides/ch11_020.webp",
+          "title": "Вопрос ведущей: уникальная формула Дяченко"
+        },
+        {
+          "time": 272.68,
+          "src": "media/slides/ch11_021.webp",
+          "title": "Полдень 13 января: двери открываются"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c28_ch11_0",
+          "shortsCode": "Круг 28",
+          "time": 141.8,
+          "question": "Костя-Местоимение и «срезавшийся» Захар: кто платит цену за рождение одного со-творца?",
+          "anchor": "Давайте остановимся у этого плоского подземелья. Рядом с будущим триумфом",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c14_ch11_1",
+          "shortsCode": "Круг 14",
+          "time": 214.04,
+          "question": "Сашка и Фарит Коженников: палач, «гильотина» или суровый «отец» — почему читатель в конце начинает ему сочувствовать?",
+          "anchor": "Остановимся перед дверью актового зала. Как вообще случилось, что палач,",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c22_ch11_2",
+          "shortsCode": "Круг 22",
+          "time": 257.98,
+          "question": "Контрольный опыт: чем Сашка Самохина отличается от Гарри Поттера, Геда («Волшебник Земноморья»), ученицы из «Урока» Ионеско и героя «Корпорации „Бросайте курить“» Кинга?",
+          "anchor": "Чем же Сашка Самохина принципиально отличается от всех этих героев",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch12",
+      "number": 12,
+      "title": "Раздел 12. Тринадцатое января: «Неуд» и рождение галактики",
+      "shortTitle": "Тринадцатое января: «Неуд» и галактика",
+      "duration": 298.17,
+      "audio": "media/chapters/ch12.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch12_001.webp",
+          "title": "Ярко освещённый актовый зал и комиссия"
+        },
+        {
+          "time": 8.14,
+          "src": "media/slides/ch12_002.webp",
+          "title": "Провал в первозданную темноту"
+        },
+        {
+          "time": 14.1,
+          "src": "media/slides/ch12_003.webp",
+          "title": "«Две звезды склонились над ней»"
+        },
+        {
+          "time": 26.34,
+          "src": "media/slides/ch12_004.webp",
+          "title": "«Почему страхом?»"
+        },
+        {
+          "time": 34.78,
+          "src": "media/slides/ch12_005.webp",
+          "title": "«Жить — значит быть уязвимым. Любить — значит"
+        },
+        {
+          "time": 49.4,
+          "src": "media/slides/ch12_006.webp",
+          "title": "Соблазн утопии: «Звучи!»"
+        },
+        {
+          "time": 66.76,
+          "src": "media/slides/ch12_007.webp",
+          "title": "Лёгкость подчинения"
+        },
+        {
+          "time": 77.6,
+          "src": "media/slides/ch12_008.webp",
+          "title": "«Нет. Потому что для меня любить означает бояться»"
+        },
+        {
+          "time": 94.64,
+          "src": "media/slides/ch12_009.webp",
+          "title": "Вопрос ведущей: страх против любви"
+        },
+        {
+          "time": 115.0,
+          "src": "media/slides/ch12_010.webp",
+          "title": "Разбившийся графин (фаза 1: катастрофа)"
+        },
+        {
+          "time": 129.68,
+          "src": "media/slides/ch12_011.webp",
+          "title": "Лавина золотых монет (фаза 2: дно провала)"
+        },
+        {
+          "time": 137.98,
+          "src": "media/slides/ch12_012.webp",
+          "title": "«Я отказываюсь бояться!» (фаза 3: звучание)"
+        },
+        {
+          "time": 146.48,
+          "src": "media/slides/ch12_013.webp",
+          "title": "Вопрос ведущей: спасение через «Неуд»"
+        },
+        {
+          "time": 171.08,
+          "src": "media/slides/ch12_014.webp",
+          "title": "Тихое чудо дома: жар у Валечки спадает"
+        },
+        {
+          "time": 184.3,
+          "src": "media/slides/ch12_015.webp",
+          "title": "«Я пока не до конца вернулась. Я тебе"
+        },
+        {
+          "time": 193.08,
+          "src": "media/slides/ch12_016.webp",
+          "title": "Вопрос ведущей: дорога домой"
+        },
+        {
+          "time": 215.48,
+          "src": "media/slides/ch12_017.webp",
+          "title": "Вопрос ведущей: цена победы (круг 26)"
+        },
+        {
+          "time": 234.76,
+          "src": "media/slides/ch12_018.webp",
+          "title": "Серебряная спираль новой галактики (фаза 1: пыль)"
+        },
+        {
+          "time": 245.04,
+          "src": "media/slides/ch12_019.webp",
+          "title": "«В начале было Слово» (фаза 2: свет во"
+        },
+        {
+          "time": 255.66,
+          "src": "media/slides/ch12_020.webp",
+          "title": "Вопрос ведущей: умолчание о Творце (круг 27)"
+        },
+        {
+          "time": 268.36,
+          "src": "media/slides/ch12_021.webp",
+          "title": "Вопрос ведущей: комнатушка у моря или трансформация?"
+        },
+        {
+          "time": 286.42,
+          "src": "media/slides/ch12_022.webp",
+          "title": "Рождение новой галактики"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c23_ch12_0",
+          "shortsCode": "Круг 23",
+          "time": 94.84,
+          "question": "«Для меня любить означает бояться»: что на самом деле старше и сильнее — «император-страх» или любовь?",
+          "anchor": "Давайте затаим дыхание в этой секунде. На первом курсе страх",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c24_ch12_1",
+          "shortsCode": "Круг 24",
+          "time": 144.54,
+          "question": "«Неуд» как единственная пятёрка: почему перейти из инструмента в со-творца можно только провалив экзамен?",
+          "anchor": "Подумайте об этом парадоксе. Два с половиной года Сашка была",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c25_ch12_2",
+          "shortsCode": "Круг 25",
+          "time": 193.28,
+          "question": "Внешний порядок всё-таки взял своё (Сашка стала Словом): что она выиграла — и оставляет ли финал путь домой?",
+          "anchor": "Но посмотрим на финал трезво. Внешний порядок всё-таки взял своё:",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c26_ch12_3",
+          "shortsCode": "Круг 26",
+          "time": 216.36,
+          "question": "Устойчивость или рост: что книга считает подлинной победой — и можно ли со-творить новый мир без утраты человечности?",
+          "anchor": "И рядом сразу второй вопрос о цене победы: что сам",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c27_ch12_4",
+          "shortsCode": "Круг 27",
+          "time": 256.74,
+          "question": "Бог, чьё имя не названо («Творение без Творца»): о чём молчит картина мира авторов?",
+          "anchor": "О чём молчит картина мира авторов, если в ней есть",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c29_ch12_5",
+          "shortsCode": "Круг 29",
+          "time": 268.68,
+          "question": "Неразрешимая развилка: остаться в безопасной «комнатушке у моря» или шагнуть в трансформацию ценой прежней жизни?",
+          "anchor": "И наконец, главная развилка, которую книга так и не решает",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch13",
+      "number": 13,
+      "title": "Раздел 13. После книги: почему роман не отпускает",
+      "shortTitle": "После книги: почему роман не отпускает",
+      "duration": 280.44,
+      "audio": "media/chapters/ch13.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch13_001.webp",
+          "title": "Тишина после последней страницы"
+        },
+        {
+          "time": 8.14,
+          "src": "media/slides/ch13_002.webp",
+          "title": "Два непримиримых лагеря читателей"
+        },
+        {
+          "time": 29.2,
+          "src": "media/slides/ch13_003.webp",
+          "title": "Упрёки оппонентов: «Творение без Творца»"
+        },
+        {
+          "time": 45.8,
+          "src": "media/slides/ch13_004.webp",
+          "title": "Линия Фарита и тревога за маму"
+        },
+        {
+          "time": 62.92,
+          "src": "media/slides/ch13_005.webp",
+          "title": "Вопрос ведущей: спор с сильнейшим оппонентом"
+        },
+        {
+          "time": 80.22,
+          "src": "media/slides/ch13_006.webp",
+          "title": "Университетский опыт по обе стороны границы"
+        },
+        {
+          "time": 95.96,
+          "src": "media/slides/ch13_007.webp",
+          "title": "Туман в голове и культура страдания"
+        },
+        {
+          "time": 107.06,
+          "src": "media/slides/ch13_008.webp",
+          "title": "Договор с читателем: бытовая точность"
+        },
+        {
+          "time": 114.5,
+          "src": "media/slides/ch13_009.webp",
+          "title": "Вопрос ведущей: договор книги (круг 31)"
+        },
+        {
+          "time": 133.14,
+          "src": "media/slides/ch13_010.webp",
+          "title": "Эмоциональный маятник чтения"
+        },
+        {
+          "time": 152.36,
+          "src": "media/slides/ch13_011.webp",
+          "title": "Вопрос ведущей: подушка горя и волны радости"
+        },
+        {
+          "time": 168.22,
+          "src": "media/slides/ch13_012.webp",
+          "title": "Холодок третьего курса"
+        },
+        {
+          "time": 183.32,
+          "src": "media/slides/ch13_013.webp",
+          "title": "Вопрос ведущей: утрата человечности (круг 33)"
+        },
+        {
+          "time": 199.04,
+          "src": "media/slides/ch13_014.webp",
+          "title": "Вечный спор о финале: голограмма или обрыв"
+        },
+        {
+          "time": 218.94,
+          "src": "media/slides/ch13_015.webp",
+          "title": "Вопрос ведущей: недосказанность финала (круг 34)"
+        },
+        {
+          "time": 236.12,
+          "src": "media/slides/ch13_016.webp",
+          "title": "Возвращение из Торпы в сегодняшний день"
+        },
+        {
+          "time": 251.08,
+          "src": "media/slides/ch13_017.webp",
+          "title": "Вопрос ведущей: наш «Институт Торпы» (круг 35)"
+        },
+        {
+          "time": 270.1,
+          "src": "media/slides/ch13_018.webp",
+          "title": "От курортного буйка до серебряной спирали"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c30_ch13_0",
+          "shortsCode": "Круг 30",
+          "time": 63.12,
+          "question": "Сильнейший оппонент: «Творение без Творца», абьюз, grooming и подмена заботы страхом — где критики правы, а где нет?",
+          "anchor": "Давайте честно выслушаем самых жёстких критиков. В чём оппоненты «Вита",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c31_ch13_1",
+          "shortsCode": "Круг 31",
+          "time": 114.7,
+          "question": "Договор и культ простой фабулы: почему 42% узнают свой вуз, а «чужие трусики» на батарее и архетип grueling academic program работают как крючок?",
+          "anchor": "Почему такая простая внешняя фабула о провинциальном вузе стала культовой",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c32_ch13_2",
+          "shortsCode": "Круг 32",
+          "time": 152.56,
+          "question": "Подушка горя и волны радости: почему от книги «невозможно оторваться», хотя читать её физически тяжело?",
+          "anchor": "Почему от романа невозможно оторваться, хотя читать его порой физически",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c33_ch13_3",
+          "shortsCode": "Круг 33",
+          "time": 183.52,
+          "question": "Глубинный страх и скрытая идея: почему читателя пугает не столько Фарит, сколько момент, когда Сашка «перестаёт хотеть уходить»?",
+          "anchor": "Какой глубинный страх за самого себя задевает эта книга —",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c34_ch13_4",
+          "shortsCode": "Круг 34",
+          "time": 219.14,
+          "question": "Взлом защит, «кот Шрёдингера» и спор о недосказанности: почему одни называют финал «голограммой», а другие — «гулким пшиком»?",
+          "anchor": "Почему одни выходят из этого финала с ощущением чуда, а",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c35_ch13_5",
+          "shortsCode": "Круг 35",
+          "time": 251.28,
+          "question": "Где сегодня работает «Институт Торпы» — и как отличить пустую тревожную гонку от подлинной трудной перестройки призвания и любви без страха?",
+          "anchor": "Где в нашей обычной жизни сегодня работает свой «Институт Торпы»",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    }
+  ]
+}
